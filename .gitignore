@@ -1,0 +1,26 @@
+# Build output
+out/
+out-noimages/
+bin/
+obj/
+dist/
+
+# UMM / loader caches
+*.cache
+
+# Local settings (contains the user's bindings/offsets)
+config.json
+
+# Presets (skin assets are not distributed with the repo)
+Presets/*.json
+Presets/*.css
+
+# Editor
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+Thumbs.db
+desktop.ini

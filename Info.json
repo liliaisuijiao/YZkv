@@ -1,0 +1,12 @@
+{
+  "Id": "YZkv",
+  "DisplayName": "YZkv",
+  "Author": "yzl",
+  "Version": "1.0.0v",
+  "ManagerVersion": "0.21.0",
+  "AssemblyName": "YZkv.dll",
+  "EntryMethod": "YZkv.Main.Load",
+  "HomePage": "https://github.com/liliaishuijiao/YZkv",
+  "Repository": "https://raw.githubusercontent.com/liliaishuijiao/YZkv/main/Repository.json",
+  "Requirements": []
+}
