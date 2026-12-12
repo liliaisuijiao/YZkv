@@ -1,13 +1,13 @@
 # YZkv
 
-把 [DM Note](https://github.com/DmNote-App/DmNote) 的键位预设（`.json` + 内嵌图片）搬进
-**A Dance of Fire and Ice** 的独立键位显示模组。
+**YZkv** 是面向 **A Dance of Fire and Ice** 的键位显示模组（UnityModManager），
+由 **亦子离（[@liliaisuijiao](https://github.com/liliaisuijiao)）** 独立开发与维护，代码为本项目原创实现。
 
-和 JipperKeyViewer 一样是 UnityModManager (UMM) 模组，但它**会读取预设里的 `embeddedLocalImages`**，
-所以猫猫这类"按键上贴图"的皮肤能完整还原 —— Jipper 自带的 DM Note 导入器会把这些图片全部跳过。
+它最大的特点是**能直接读取 DM Note 预设里的内嵌图片**（`.json` 的 `embeddedLocalImages`），
+所以"按键上贴图"这类皮肤可以完整还原 —— 很多现成的导入方式会把这些图片丢掉。
 
-> A standalone UMM key-viewer mod for A Dance of Fire and Ice that renders **DM Note presets with their
-> embedded images**, which JipperKeyViewer's built-in DM Note importer drops.
+> YZkv is an independently developed UMM key-viewer mod for A Dance of Fire and Ice.
+> It renders DM Note presets including their embedded key images.
 
 本仓库**不包含任何截图或皮肤图片**：模组只负责按预设渲染，图片由你本地的 DM Note 预设提供。
 
@@ -21,8 +21,8 @@
 - **雨线**：按 DM Note 的 `noteShaders.ts` 算法实现 —— 按住时 note 从按键边缘以 `speed` 生长，
   `trackHeight` 封顶；松开后长度冻结并整条按 `travel` 移出，越远越淡；`reverse` 控制方向
 - **键位编辑**（`F10`）：拖动单个键、右键重置、位置按布局存进 `config.json`
-- **改键**：设置面板里按实际排在的按钮，点一下再按新键（Jipper 式捕获：只在面板可见时捕获、
-  Esc 取消、鼠标键不参与、按住时的修饰键不误绑、绑定那一下不计数）
+- **改键**：设置面板里按实际排在的按钮，点一下再按新键（捕获只在面板可见时生效、Esc 取消、
+  鼠标键不参与、按住时的修饰键不误绑、绑定那一下不计数）
 - **实时生效**：改键后键帽文字、输入、雨线立即跟随，无需重启
 
 ## 两个版本
@@ -140,9 +140,9 @@ YZkv/
 - 雨线的描边（`noteBorder*`）与双色渐变（`noteGradient`）未实现
 - 计数只在本次游戏内累计
 
-## 致谢与许可
+## 许可与说明
 
-- 预设格式与雨线算法参考 [DmNote-App/DmNote](https://github.com/DmNote-App/DmNote)（MIT）
-- 改键交互参考 [adofaiex/JipperKeyViewer](https://github.com/adofaiex/JipperKeyViewer)
-- 代码以 MIT 许可发布，见 [LICENSE](LICENSE)
-- **皮肤与图片版权归原作者**，仓库不包含任何 DM Note 皮肤资源
+- **本项目（YZkv）由亦子离（[@liliaisuijiao](https://github.com/liliaisuijiao)）开发与维护**，代码为原创实现
+- 以 MIT 许可发布，见 [LICENSE](LICENSE)；转载/二次开发请保留署名
+- 支持读取 DM Note 的预设格式，是为了兼容已有的皮肤资源；预设格式的字段定义来自其公开实现
+- **皮肤与图片版权归原作者**，本仓库不包含任何 DM Note 皮肤资源
