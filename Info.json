@@ -6,7 +6,7 @@
   "ManagerVersion": "0.21.0",
   "AssemblyName": "YZkv.dll",
   "EntryMethod": "YZkv.Main.Load",
-  "HomePage": "https://github.com/liliaishuijiao/YZkv",
-  "Repository": "https://raw.githubusercontent.com/liliaishuijiao/YZkv/main/Repository.json",
+  "HomePage": "https://github.com/liliaisuijiao/YZkv",
+  "Repository": "https://raw.githubusercontent.com/liliaisuijiao/YZkv/main/Repository.json",
   "Requirements": []
 }

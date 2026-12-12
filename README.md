@@ -58,7 +58,7 @@ dotnet 构建同理：`dotnet build -p:NoImages=true -p:GameManaged=...`。
 4. 把任意 DM Note 预设 `.json` 放进 `Mods\YZkv\Presets\`
    （没有预设时面板会提示目录位置）
 
-也可以从 [Releases](https://github.com/liliaishuijiao/YZkv/releases) 下载
+也可以从 [Releases](https://github.com/liliaisuijiao/YZkv/releases) 下载
 `YZkv.zip` 解压到 `Mods\`。UMM 的更新检查读取仓库根目录的
 [`Repository.json`](Repository.json)，发新版本时改它的 `Version` / `DownloadUrl` 并上传新的 zip 即可。
 
